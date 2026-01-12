@@ -4,6 +4,8 @@
 <dict>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>NSCameraUsageDescription</key>
+    <string>Camera access is required for face detection</string>
 	<key>CFBundleDisplayName</key>
 	<string>Flutter Face Detector</string>
 	<key>CFBundleExecutable</key>
