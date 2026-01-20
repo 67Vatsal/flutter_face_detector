@@ -247,3 +247,5 @@ class MultiFacePainter extends CustomPainter {
   }
 }
 
+// flutter create --template=package face_detector
+
